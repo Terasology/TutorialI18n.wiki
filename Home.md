@@ -38,7 +38,7 @@ is tedious and highly inefficient, there too many languages in the world.
 
 
 Instead of using hardcoded strings, the idea is to use a key for the string and lookup the actual content depending on the player’s language. This logic is contained in the `TranslationSystem`.
-Here's how the code would look
+Remove the hardcoded string and replace it with `${MyModule:greeter#greet}`
 
 ```java
 @RegisterSystem
@@ -56,9 +56,8 @@ public class GreeterSystem extends BaseComponentSystem {
 }
 ```
 
-The parameter `${MyModule:greeter#greet}` tells the translation system to search for an translation entry in the module `MyModule` (use `engine` for the engine project). The entry is expected to be in a file named `greeter.lang` containing the key `greet`. 
+The parameter `${MyModule:greeter#greet}` tells the translation system to search for an translation entry in the module `MyModule` (use `engine` for the engine project). The entry is expected to be in a file named `greeter.lang` containing the key `greet`. So go ahead and create a file create the asset file located at `assets/i18n/*.lang`. 
 
-All i18n entries are registered in an asset file, located at `assets/i18n/*.lang`.
 For our example, we need a file `MyModule/assets/i18n/greeter.lang`:
 ```
 {
@@ -66,9 +65,9 @@ For our example, we need a file `MyModule/assets/i18n/greeter.lang`:
 }
 ```
 
-This file contains a number of comma-separated entries with the key of the translation string. Values should be similar to the keys in this file.
+This file can contain a number of comma-separated entries with the key of the translation string. Values should be similar to the keys in this file.
 
-Languages are than added in additional files with an *_xx.lang prefix, where xx should be an ISO 639-1 two-letter language code.
+Languages are than added in additional files with an *_xx.lang prefix, where xx should be an [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) two-letter language code. Depending on the language select the appropriate value from these language specific files is then selected and used.  
 
 For our example, we need `MyModule/assets/i18n/greeter_en.lang`:
 ```
@@ -82,4 +81,11 @@ and similar to this one, `MyModule/assets/i18n/greeter_es.lang`:
   "greet": "Hola, nuevo jugador."
 }
 ```
-In these files the keys map to the entries in the general file, with the values being the translated strings. It is not required to translate all these files by hand inside the json syntax. Instead, Terasology offers a weblate frontend, which is described in the next section.
+
+Let's say you want to add German. All you have to do is create a file `MyModule/assets/i18n/greeter_de.lang`.
+```
+{
+  "greet": "Hallo neuer Spieler."
+}
+```
+Again, in these files the keys map to the entries in the general file, with the values being the translated strings. It is not required to translate all these files by hand inside the json syntax. Instead, Terasology offers a weblate frontend, which is described in the next section.
