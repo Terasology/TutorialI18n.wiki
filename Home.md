@@ -1,6 +1,6 @@
 # Welcome to the TutorialI18n wiki!
 
-A game should be available in languages other than English. We want everyone anyone to be able to play the game. The game should not have the language constraint. Using I18n(Internationalization), this can be easily achieved.
+A game should be available in languages other than English. We want everyone and anyone to be able to play the game. The game should not have a language constraint. Using I18n(Internationalization), this can be easily achieved.
 Adding new languages to the game or helping out with translating single strings is easy and helpful as it allows players from all over the world to enjoy the game, unhindered by language barriers!
 
 ## Internationalization / I18n
