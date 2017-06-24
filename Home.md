@@ -1,3 +1,7 @@
+This tutorial talks about two things:
+[1. Internationalization (I18n)](#internationalization--i18n)
+[2. Localisation (I10n)]()
+
 # Welcome to the TutorialI18n wiki!
 
 A game should be available in languages other than English. We want everyone and anyone to be able to play the game. The game should not have a language constraint. Using I18n(Internationalization), this can be easily achieved.
