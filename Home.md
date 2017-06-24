@@ -7,7 +7,7 @@ Adding new languages to the game or helping out with translating single strings 
 Internationalization (I18n) is the process to design software for different languages, without changing the code for each language. 
 Let's try and understand with an example. Let's say you have to make a simple pop-up which says "Hello New Player!" when the game starts. You wouldn't want a Spanish player to see this, he/she was would may be prefer seeing "Hola nuevo jugador". The code for the pop-up is something like
 
-'''java
+```java
 @RegisterSystem
 public class GreeterSystem extends BaseComponentSystem {
 
@@ -18,4 +18,4 @@ public class GreeterSystem extends BaseComponentSystem {
         logger.info("Hello, new player.");
     }
 }
-'''
+```
