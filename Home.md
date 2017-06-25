@@ -1,6 +1,7 @@
 This tutorial talks about two things:
 
 [1. Internationalization (I18n)](#internationalization--i18n)
+
 [2. Localisation (I10n)]()
 
 # Welcome to the TutorialI18n wiki!
@@ -94,3 +95,31 @@ Let's say you want to add German. All you have to do is create a file `MyModule/
 }
 ```
 Again, in these files the keys map to the entries in the general file, with the values being the translated strings. It is not required to translate all these files by hand inside the json syntax. Instead, Terasology offers a weblate frontend, which is described in the next section.
+
+## Localization / l10n
+Now that you know how to refer to the selected language's correct key, let's talk about how to store the correct value. Localization (l10n)is the actual translation of the extracted strings and requires no or less programming effort. 
+
+There are currently two ways of translating the game:
+
+1. **(Recommended)** Using our Weblate interface, available at [http://translate.terasology.org/](http://translate.terasology.org/).
+
+2. Manually creating or editing text bundle files.
+
+The former is the better option, as it allows us to easily review new translations or suggested changes.
+
+### Manual Translation
+To keep things neat, clean and easily reviewable we advise you to work on the translation using a feature branch:
+
+* `git checkout development`
+* `git branch feature/MyTranslation`
+* `git checkout feature/MyTranslation`
+
+To add a new language to the game, copy the contents of `*.lang` eg. `menu.lang` to the file where you will translate it eg. `menu_**.lang` in the `assets/i18n` directory. The `**` will be the [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) two-letter language code. 
+
+When your translation is finished, add a tiny flag to represent the language in the settings! To do this, download an appropriate 16x11 icon from the famfamfam.com icon pack (or create your own 16x11 icon) and place it inside `engine/src/main/resources/assets/textures/ui/icons`. Rename it to `flag_xx.png`, `xx` being the two-letter code you’ve used before.
+
+To submit a new Translation we would want you to create a pull request which will be merged after some review. Here's how you can go about doing that:
+
+* `git commit <message etc.>`
+* `git push`
+* [Open a new pull request](https://oniatus.github.io/workflow/contributing.html#create-pr)
