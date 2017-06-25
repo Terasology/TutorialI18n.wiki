@@ -1,4 +1,4 @@
-This tutorial talks about two things:
+This [tutorial](#welcome-to-the-tutoriali18n-wikisss) talks about two things:
 
 [1. Internationalization (I18n)](#internationalization--i18n)
 
