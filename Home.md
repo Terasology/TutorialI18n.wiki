@@ -2,7 +2,7 @@ This [tutorial](#welcome-to-the-tutoriali18n-wiki) talks about two things:
 
 [1. Internationalization (I18n)](#internationalization--i18n)
 
-[2. Localisation (I10n)]()
+[2. Localisation (I10n)](#localization--l10n)
 
 # Welcome to the TutorialI18n wiki!
 
