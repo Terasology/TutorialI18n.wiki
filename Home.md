@@ -15,7 +15,7 @@ Let's try and understand with an example. Let's say you have to display "Hello N
 
 ```java
 @RegisterSystem
-public class GreeterSystem extends BaseComponentSystem {
+public class GreetInEnglish extends BaseComponentSystem {
 
     private static final Logger logger = LoggerFactory.getLogger(GreeterSystem.class);
 
@@ -30,7 +30,7 @@ Now for a Spanish player, to have a different game with something like this
 
 ```java
 @RegisterSystem
-public class GreeterSystem extends BaseComponentSystem {
+public class GreetInSpanish extends BaseComponentSystem {
 
     private static final Logger logger = LoggerFactory.getLogger(GreeterSystem.class);
 
