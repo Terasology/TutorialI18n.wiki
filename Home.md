@@ -116,7 +116,7 @@ To keep things neat, clean and easily reviewable we advise you to work on the tr
 
 To add a new language to the game, copy the contents of `*.lang` eg. `menu.lang` to the file where you will translate it eg. `menu_**.lang` in the `assets/i18n` directory. The `**` will be the [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) two-letter language code. 
 
-When your translation is finished, add a tiny flag to represent the language in the settings! To do this, download an appropriate 16x11 icon from the famfamfam.com icon pack (or create your own 16x11 icon) and place it inside `engine/src/main/resources/assets/textures/ui/icons`. Rename it to `flag_xx.png`, `xx` being the two-letter code you’ve used before.
+When your translation is finished, add a tiny flag to represent the language in the settings! To do this, download an appropriate 16x11 icon from [famfamfam flag icons](http://www.famfamfam.com/lab/icons/flags/) icon pack (or create your own 16x11 icon) and place it inside `engine/src/main/resources/assets/textures/ui/icons`. Rename it to `flag_xx.png`, `xx` being the two-letter code you’ve used before.
 
 To submit a new Translation we would want you to create a pull request which will be merged after some review. Here's how you can go about doing that:
 
